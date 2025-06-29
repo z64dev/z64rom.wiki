@@ -59,7 +59,7 @@ Symbol osSyncPrintf (RAM: 0x80002130, ROM: 0x002D30, build/src/boot/is_debug.o)
 ```
 # I can't make my patch fit into this limited space!
 
-Utilize [LibUser](https://github.com/z64tools/z64rom/wiki/LibUser) to have **"hooks"**.
+Utilize [LibUser](https://github.com/z64utils/z64rom/wiki/LibUser) to have **"hooks"**.
 
 This happens by taking part of the code, or all of it into a function that will be stored in the LibUser. 
 

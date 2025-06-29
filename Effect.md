@@ -25,6 +25,6 @@ src/effect/<b>0xXXXX-</b>EffectName/
 ## Content
 - *.c
 - *.h
-- [make.cfg](https://github.com/z64tools/z64rom/wiki#makecfg)
+- [make.cfg](https://github.com/z64utils/z64rom/wiki#makecfg)
 
 Src directory is required to have atleast one `*.c` file in order to compile.
