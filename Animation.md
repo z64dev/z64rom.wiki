@@ -1,1 +1,1 @@
-TODO
+Place exported anim .bins from objex2.6 in src/link_animation folder, then turn "Run SO additional tasks when building" in SharpOcarina so it creates references to those animations in Player folder

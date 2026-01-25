@@ -46,11 +46,11 @@
   - [SFX](https://github.com/z64utils/z64rom/wiki/SoundEffect)
 
 - System
-  - [Animation](https://github.com/z64utils/z64rom/wiki/Animation)
-  - [Kaleido](https://github.com/z64utils/z64rom/wiki/Kaleido)
-  - [Skybox](https://github.com/z64utils/z64rom/wiki/Skybox)
-  - [State](https://github.com/z64utils/z64rom/wiki/State)
-  - [Static](https://github.com/z64utils/z64rom/wiki/Static)
+  - [Link Animations](https://github.com/z64utils/z64rom/wiki/Animation)
+  - [Player/Pause](https://github.com/z64utils/z64rom/wiki/Kaleido)
+  - [Skyboxes](https://github.com/z64utils/z64rom/wiki/Skybox)
+  - [State Overlays](https://github.com/z64utils/z64rom/wiki/State)
+  - [Custom Text](https://github.com/z64utils/z64rom/wiki/Text)
 
 - Other
   - [include/](https://github.com/z64utils/z64rom/wiki/Include)
