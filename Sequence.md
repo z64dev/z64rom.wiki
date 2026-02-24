@@ -2,7 +2,7 @@ helpful tutorial: https://www.youtube.com/watch?v=bodXnADlfiM
 
 config.toml example:
 
-`bank_id         = [ 0x03 ]
+bank_id         = [ 0x03 ]
 # Sample Medium types [ram/unk/cart/ddrive]
 medium_type     = "cart"
 # Sequence Player types [sfx/fanfare/bgm/demo]
@@ -12,5 +12,5 @@ sequence_flags  = [ "allow_enemy_bgm" ]
 [seq64]
     master_volume   = 128
     # flstudio        = true
-    loop            = true`
+    loop            = true
 
