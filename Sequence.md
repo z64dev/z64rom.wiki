@@ -1,7 +1,7 @@
 helpful tutorial: https://www.youtube.com/watch?v=bodXnADlfiM
 
 config.toml example:
-
+```c
 bank_id         = [ 0x03 ]
 # Sample Medium types [ram/unk/cart/ddrive]
 medium_type     = "cart"
@@ -13,4 +13,4 @@ sequence_flags  = [ "allow_enemy_bgm" ]
     master_volume   = 128
     # flstudio        = true
     loop            = true
-
+```
